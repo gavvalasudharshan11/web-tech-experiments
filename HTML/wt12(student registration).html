@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Registration </title>
+    <style>
+        body{
+            font-size: large;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        form{
+            display: grid;
+        }
+        fieldset {
+            border: 1px solid;
+            border-radius: 5px;
+            padding: 15px;
+            background-color: #d0d4bb;
+        }
+        h1,h3 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+            input[type="email"],
+            input[type="password"],
+            input[type="url"],
+            select 
+            {
+                width: 95%;
+                padding: 8px;
+                margin-bottom: 10px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+            }
+        .header
+        {
+            height: 50px;
+            display: flex;
+            align-items: center;
+        }
+        .container
+        {
+            width: 80%;
+            max-width: 850px;
+            margin: 10px auto;
+            padding: 20px;
+            background-color:#c9ac77;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        button
+        {
+            background-color: #0077b5;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor:pointer;
+            margin-right: 15px;
+        }
+    </style>
+</head>
+<body >
+    <div class="container">
+        <h1>Student Registration Form</h1>
+        <fieldset>
+            <legend><b>Personal Details </b></legend>
+            <label for="fname">FULL NAME</label><br>
+            <input type="text" name="fname" id="fname"><br>
+            <label for="img" >Image</label><br>
+            <input type="file" id="img" accept=".jpg" required><br>
+            <label for="doc">Date of Birth</label><br>
+            <input type="date" name="doc" id="doc"><br>
+            <label for="gender">GENDER<br>
+            <input type="radio" value="gender">Male <br>
+            <input type="radio" value="gender">Female <br>
+            <input type="radio" value="gender">Others <br>
+            </label>
+            <label for="">Religion</label><br>
+            <select name="region" id="region"><br>
+                <option value="">caste</option>
+                <option value="">OC  </option>
+                <option value="">BC  </option>
+                <option value="">SC  </option>
+                <option value="">ST  </option>
+                <Option value="">Others   </Option>
+            </select><br>             
+            <label for="faname">Father's Name:</label><br>
+            <input type="text" name="Faname" id="faname"><br>
+            <label for="mname">Mother's Name:</label><br>
+            <input type="text" name="mname" id="mname"><br>
+            <label for="email">Personal Email:</label><br>
+            <input type="email" name="email" id="email"><br>
+            <label for="number">Student's Mobile Number:</label><br>
+            <input type="number" name="number" id="number"><br>
+            <label for="number">Parent's Number:</label><br>
+            <input type="number" name="number" id="number"><br>
+            <label for="number">Aadhar Card Number:</label><br>
+            <input type="number" name="number" id="number"><br>
+            <label for="address">Address</label><br>
+            <textarea cols="50" rows="10" value="address">address
+            </textarea><br><br>
+        </fieldset><br>
+        <fieldset>
+                <legend><b>Education details</b></legend><br>
+                <h3>SSC</h3>
+                <label for="sscname">FULL NAME <small>(as per SSC)</small></label><br>
+                <input type="text" name="sscname" id="sscname"><br>
+                <label for="number">SSC Marks</label><br>
+                <input type="number" name="number" id="number"><br>
+                <label for="rollno">SSC Roll NO:</label><br>
+                <input type="number" name="rollno" id="rollno">
+                <h3>Diploma</h3>
+                <label for="pinno">PIN Number:</label><br>
+                <input type="text" name="pinno" id="pinno"><br>
+                <label for="perc"> Percentage:</label><br>
+                <input type="number" name="perc" id="perc"><br>
+        </fieldset><br>
+        <fieldset>
+                <legend><b>Courses Details</b></legend><br>
+                <label for="Btech">Choose a Department:</label>
+                <select id="Btech">
+                    <option value="Choose">Choose</option>
+                    <option value="Cse">CSE</option>
+                    <option value="CsD">CSD</option>
+                    <option value="CsAi">CsA</option>
+                    <option value="Ece">ECE</option>
+                    <option value="Eee">EEE</option>
+                    <option value="Ece">MECH</option>
+                    <option value="Eee">CIVIL</option>
+                </select><br>
+        </fieldset><br>
+        <fieldset>
+                <label for="">Submit</label><br>
+                <button type="Submit">Register</button>
+                <button type="reset">Reset</button>
+
+        </fieldset>
+    </div>
+</body>
+</html>
